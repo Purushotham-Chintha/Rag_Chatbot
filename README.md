@@ -153,4 +153,4 @@ See `requirements.txt`. Key packages:
 
 **Purushotham Chintha**  
 Self-taught AI/ML practitioner | Hyderabad, India  
-[GitHub](https://github.com/your-username) • [LinkedIn](https://linkedin.com/in/your-profile)
+[GitHub](https://github.com/Purushotham-Chintha) • [LinkedIn](https://www.linkedin.com/in/purushotham-c-36975b3b0?utm_source=share_via&utm_content=profile&utm_medium=member_android)
