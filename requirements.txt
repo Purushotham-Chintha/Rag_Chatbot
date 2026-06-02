@@ -1,0 +1,12 @@
+langchain
+langchain-text-splitters
+langchain-community
+setuptools
+langchain-openai
+python-dotenv
+pypdf
+langchain-voyageai
+pymongo
+langchain-mongodb
+langchain-classic
+-e .
